@@ -1,0 +1,8 @@
+env/
+
+*.h5
+*.pkl
+*.pt
+
+__pycache__/
+.ipynb_checkpoints/
